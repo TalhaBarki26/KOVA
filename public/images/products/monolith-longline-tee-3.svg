@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#7A8571"/>
+      <path d="M0 12 H24 M12 0 V24" stroke="#EAEAE6" stroke-width="0.8" opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="#F7F7F5"/>
+  <rect x="80" y="90" width="640" height="680" fill="url(#weave)" stroke="#111111" stroke-width="1.5"/>
+  <rect x="130" y="140" width="540" height="580" fill="none" stroke="#EAEAE6" stroke-width="1" opacity="0.35"/>
+  <circle cx="630" cy="680" r="46" fill="#222224" stroke="#EAEAE6" stroke-width="1.5"/>
+  <text x="80" y="835" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#111111">KOVA TEXTILE SPEC // LONGLINE TEE</text>
+  <text x="80" y="870" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="1" fill="#111111">MONOLITH LONGLINE TEE</text>
+  <text x="80" y="905" font-family="monospace" font-size="13" fill="#666666">COLORWAY: SAGE  |  VIEW 03 / FABRIC DETAIL</text>
+</svg>

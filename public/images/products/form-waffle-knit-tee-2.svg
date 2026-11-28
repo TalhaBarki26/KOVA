@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#ECECE9"/>
+  <line x1="60" y1="60" x2="740" y2="60" stroke="#DCDCD8" stroke-width="1"/>
+  <line x1="60" y1="900" x2="740" y2="900" stroke="#DCDCD8" stroke-width="1"/>
+  <text x="60" y="46" font-family="monospace" font-size="12" letter-spacing="3" fill="#6B6B6B">KOVA STUDIO / KNIT TEE</text>
+  <text x="740" y="46" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#6B6B6B">02 / 03</text>
+  
+    <path d="M275 180 L345 162 Q400 176 455 162 L525 180 L650 285 L580 375 L525 328 L525 805 L275 805 L275 328 L220 375 L150 285 Z"
+      fill="#3E4042" stroke="#EAEAE6" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="275" y1="258" x2="525" y2="258" stroke="#EAEAE6" stroke-width="1.5" opacity="0.35"/>
+    <line x1="400" y1="258" x2="400" y2="805" stroke="#EAEAE6" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.32"/>
+    <rect x="356" y="308" width="88" height="88" fill="none" stroke="#EAEAE6" stroke-width="1.4" opacity="0.45"/>
+    <text x="400" y="356" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="4" fill="#EAEAE6" opacity="0.65">ARCHIVE</text>
+  
+  <text x="60" y="940" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#111111">FORM WAFFLE KNIT TEE</text>
+  <text x="740" y="940" text-anchor="end" font-family="monospace" font-size="12" fill="#6B6B6B">CHARCOAL</text>
+</svg>

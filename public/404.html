@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KOVA — Redirecting...</title>
+    <link rel="icon" type="image/svg+xml" href="__VITE_BASE__favicon.svg" />
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+        background: #ffffff;
+        color: #111111;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 24px;
+      }
+      .box {
+        max-width: 440px;
+        border: 1px solid #e4e4e0;
+        background: #f5f5f3;
+        padding: 32px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #6c6c68;
+        margin: 0 0 10px;
+      }
+      h1 {
+        font-size: 22px;
+        font-weight: 500;
+        margin: 0 0 12px;
+      }
+      p {
+        font-size: 14px;
+        color: #6c6c68;
+        margin: 0 0 20px;
+      }
+      a {
+        display: inline-block;
+        padding: 10px 18px;
+        background: #111111;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+    </style>
+    <script>
+      (function () {
+        var injectedBase = '__VITE_BASE__';
+        var loc = window.location;
+        var path = loc.pathname || '/';
+        var base = '/';
+
+        if (injectedBase.indexOf('__VITE_BASE') !== 0) {
+          base = injectedBase;
+        } else {
+          var segments = path.split('/').filter(Boolean);
+          base = segments.length > 0 && /\.github\.io$/i.test(loc.hostname) ? '/' + segments[0] + '/' : '/';
+        }
+
+        var rest = path.indexOf(base) === 0 ? path.slice(base.length).replace(/^\/+/, '') : path.replace(/^\/+/, '');
+        var target = loc.origin + base + (rest ? '#/' + rest + loc.search : '');
+        if (target !== loc.href) {
+          loc.replace(target);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="box">
+      <p class="eyebrow">KOVA Archive Demo</p>
+      <h1>Page not found</h1>
+      <p>Redirecting you back to the storefront.</p>
+      <a href="./">Return to KOVA</a>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#F4F4F2"/>
+  <line x1="60" y1="60" x2="740" y2="60" stroke="#DCDCD8" stroke-width="1"/>
+  <line x1="60" y1="900" x2="740" y2="900" stroke="#DCDCD8" stroke-width="1"/>
+  <text x="60" y="46" font-family="monospace" font-size="12" letter-spacing="3" fill="#6B6B6B">KOVA STUDIO / DENIM</text>
+  <text x="740" y="46" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#6B6B6B">01 / 03</text>
+  
+    <path d="M272 165 L528 165 L545 845 L430 845 L400 395 L370 845 L255 845 Z"
+      fill="#2D3E58" stroke="#EAEAE6" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="271" y1="205" x2="529" y2="205" stroke="#EAEAE6" stroke-width="2" opacity="0.6"/>
+    
+      <line x1="400" y1="165" x2="400" y2="325" stroke="#EAEAE6" stroke-width="2" opacity="0.65"/>
+      <path d="M275 210 Q315 245 315 295" fill="none" stroke="#EAEAE6" stroke-width="1.8" opacity="0.55"/>
+      <path d="M525 210 Q485 245 485 295" fill="none" stroke="#EAEAE6" stroke-width="1.8" opacity="0.55"/>
+    
+    
+        <rect x="292" y="218" width="38" height="34" fill="none" stroke="#EAEAE6" stroke-width="1.4" opacity="0.6"/>
+        <line x1="400" y1="395" x2="400" y2="205" stroke="#EAEAE6" stroke-width="1.8" opacity="0.55"/>
+      
+    
+      <line x1="255" y1="827" x2="370" y2="827" stroke="#EAEAE6" stroke-width="1.4" opacity="0.45"/>
+      <line x1="430" y1="827" x2="545" y2="827" stroke="#EAEAE6" stroke-width="1.4" opacity="0.45"/>
+    
+    
+  
+  <text x="60" y="940" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#111111">SELVEDGE RELAXED STRAIGHT JEAN</text>
+  <text x="740" y="940" text-anchor="end" font-family="monospace" font-size="12" fill="#6B6B6B">INDIGO</text>
+</svg>

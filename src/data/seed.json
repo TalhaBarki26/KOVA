@@ -1,0 +1,889 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Heavyweight Boxy Tee 01",
+      "slug": "heavyweight-boxy-tee-01",
+      "description": "Cut from 300 GSM combed cotton jersey with dropped shoulders, thick ribbed collar, and a relaxed boxy silhouette.",
+      "price": 4500,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Boxy Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Washed Black",
+        "Bone"
+      ],
+      "stockBySize": {
+        "S": 12,
+        "M": 18,
+        "L": 14,
+        "XL": 8
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/heavyweight-boxy-tee-01-1.svg",
+        "images/products/heavyweight-boxy-tee-01-2.svg",
+        "images/products/heavyweight-boxy-tee-01-3.svg"
+      ],
+      "totalStock": 52,
+      "createdAt": "2026-11-01T10:00:00.000Z",
+      "updatedAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Archive Drop-Shoulder Tee",
+      "slug": "archive-drop-shoulder-tee",
+      "description": "Garment-dyed midweight jersey featuring tonal twin-needle stitching and an elongated sleeve profile.",
+      "price": 4200,
+      "salePrice": 3400,
+      "category": "t-shirts",
+      "subcategory": "Oversized Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Charcoal",
+        "Ash"
+      ],
+      "stockBySize": {
+        "S": 9,
+        "M": 14,
+        "L": 11,
+        "XL": 6
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/archive-drop-shoulder-tee-1.svg",
+        "images/products/archive-drop-shoulder-tee-2.svg",
+        "images/products/archive-drop-shoulder-tee-3.svg"
+      ],
+      "totalStock": 40,
+      "createdAt": "2026-11-01T11:00:00.000Z",
+      "updatedAt": "2026-11-01T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Atelier Mockneck Jersey Tee",
+      "slug": "atelier-mockneck-jersey-tee",
+      "description": "Structured 280 GSM interlock cotton tee built with a clean high-ribbed mock neckline for minimal layering.",
+      "price": 4800,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Mockneck Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Bone",
+        "Jet Black"
+      ],
+      "stockBySize": {
+        "S": 8,
+        "M": 12,
+        "L": 10,
+        "XL": 5
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/atelier-mockneck-jersey-tee-1.svg",
+        "images/products/atelier-mockneck-jersey-tee-2.svg",
+        "images/products/atelier-mockneck-jersey-tee-3.svg"
+      ],
+      "totalStock": 35,
+      "createdAt": "2026-11-01T12:00:00.000Z",
+      "updatedAt": "2026-11-01T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Studio Pigment Washed Tee",
+      "slug": "studio-pigment-washed-tee",
+      "description": "Enzyme-washed cotton tee with subtle sun-faded seams and an easy everyday drape.",
+      "price": 4400,
+      "salePrice": 3600,
+      "category": "t-shirts",
+      "subcategory": "Washed Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Slate",
+        "Chalk"
+      ],
+      "stockBySize": {
+        "S": 6,
+        "M": 10,
+        "L": 9,
+        "XL": 0
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/studio-pigment-washed-tee-1.svg",
+        "images/products/studio-pigment-washed-tee-2.svg",
+        "images/products/studio-pigment-washed-tee-3.svg"
+      ],
+      "totalStock": 25,
+      "createdAt": "2026-11-01T13:00:00.000Z",
+      "updatedAt": "2026-11-01T13:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Mono Seam Pocket Tee",
+      "slug": "mono-seam-pocket-tee",
+      "description": "Architectural center-back seam construction paired with a discreet tonal chest patch pocket.",
+      "price": 4600,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Pocket Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Ecru"
+      ],
+      "stockBySize": {
+        "S": 11,
+        "M": 15,
+        "L": 12,
+        "XL": 7
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/mono-seam-pocket-tee-1.svg",
+        "images/products/mono-seam-pocket-tee-2.svg",
+        "images/products/mono-seam-pocket-tee-3.svg"
+      ],
+      "totalStock": 45,
+      "createdAt": "2026-11-01T14:00:00.000Z",
+      "updatedAt": "2026-11-01T14:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Core Compact Cotton Tee",
+      "slug": "core-compact-cotton-tee",
+      "description": "Crisp 250 GSM compact-spun jersey designed for breathable daily wear without losing collar shape.",
+      "price": 3800,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Essential Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Chalk",
+        "Washed Black"
+      ],
+      "stockBySize": {
+        "S": 20,
+        "M": 25,
+        "L": 22,
+        "XL": 15
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/core-compact-cotton-tee-1.svg",
+        "images/products/core-compact-cotton-tee-2.svg",
+        "images/products/core-compact-cotton-tee-3.svg"
+      ],
+      "totalStock": 82,
+      "createdAt": "2026-11-01T15:00:00.000Z",
+      "updatedAt": "2026-11-01T15:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "name": "Raw Hem Oversized Tee",
+      "slug": "raw-hem-oversized-tee",
+      "description": "Slightly cropped boxy torso with reverse shoulder seams and clean raw-edge cuff finishing.",
+      "price": 4700,
+      "salePrice": 3900,
+      "category": "t-shirts",
+      "subcategory": "Oversized Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Espresso",
+        "Sand"
+      ],
+      "stockBySize": {
+        "S": 7,
+        "M": 13,
+        "L": 11,
+        "XL": 4
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/raw-hem-oversized-tee-1.svg",
+        "images/products/raw-hem-oversized-tee-2.svg",
+        "images/products/raw-hem-oversized-tee-3.svg"
+      ],
+      "totalStock": 35,
+      "createdAt": "2026-11-01T16:00:00.000Z",
+      "updatedAt": "2026-11-01T16:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "name": "Gridline Heavy Jersey Tee",
+      "slug": "gridline-heavy-jersey-tee",
+      "description": "Dense loopback-inspired jersey tee with subtle geometric tonal back panel and structured fit.",
+      "price": 5200,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Graphic Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Jet Black",
+        "Stone"
+      ],
+      "stockBySize": {
+        "S": 9,
+        "M": 16,
+        "L": 14,
+        "XL": 9
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/gridline-heavy-jersey-tee-1.svg",
+        "images/products/gridline-heavy-jersey-tee-2.svg",
+        "images/products/gridline-heavy-jersey-tee-3.svg"
+      ],
+      "totalStock": 48,
+      "createdAt": "2026-11-01T17:00:00.000Z",
+      "updatedAt": "2026-11-01T17:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "name": "Form Waffle Knit Tee",
+      "slug": "form-waffle-knit-tee",
+      "description": "Textured micro-waffle cotton short sleeve with relaxed fit and clean straight hem.",
+      "price": 4900,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Knit Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sand",
+        "Charcoal"
+      ],
+      "stockBySize": {
+        "S": 10,
+        "M": 14,
+        "L": 10,
+        "XL": 6
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/form-waffle-knit-tee-1.svg",
+        "images/products/form-waffle-knit-tee-2.svg",
+        "images/products/form-waffle-knit-tee-3.svg"
+      ],
+      "totalStock": 40,
+      "createdAt": "2026-11-01T18:00:00.000Z",
+      "updatedAt": "2026-11-01T18:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "name": "Utility Raglan Panel Tee",
+      "slug": "utility-raglan-panel-tee",
+      "description": "Cut-and-sew raglan sleeve T-shirt featuring underarm gussets and reinforced collar taping.",
+      "price": 4500,
+      "salePrice": 3750,
+      "category": "t-shirts",
+      "subcategory": "Raglan Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Navy",
+        "Bone"
+      ],
+      "stockBySize": {
+        "S": 8,
+        "M": 12,
+        "L": 8,
+        "XL": 5
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/utility-raglan-panel-tee-1.svg",
+        "images/products/utility-raglan-panel-tee-2.svg",
+        "images/products/utility-raglan-panel-tee-3.svg"
+      ],
+      "totalStock": 33,
+      "createdAt": "2026-11-01T19:00:00.000Z",
+      "updatedAt": "2026-11-01T19:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "name": "Monolith Longline Tee",
+      "slug": "monolith-longline-tee",
+      "description": "Extended hem silhouette crafted in soft brushed cotton with side-seam vents for movement.",
+      "price": 4300,
+      "salePrice": null,
+      "category": "t-shirts",
+      "subcategory": "Longline Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Sage",
+        "Washed Black"
+      ],
+      "stockBySize": {
+        "S": 12,
+        "M": 16,
+        "L": 13,
+        "XL": 8
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/monolith-longline-tee-1.svg",
+        "images/products/monolith-longline-tee-2.svg",
+        "images/products/monolith-longline-tee-3.svg"
+      ],
+      "totalStock": 49,
+      "createdAt": "2026-11-01T20:00:00.000Z",
+      "updatedAt": "2026-11-01T20:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "name": "Sunfade Mineral Dye Tee",
+      "slug": "sunfade-mineral-dye-tee",
+      "description": "Mineral-washed heavyweight tee delivering unique low-contrast tonal highs and lows.",
+      "price": 5100,
+      "salePrice": 4100,
+      "category": "t-shirts",
+      "subcategory": "Washed Tee",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Rust",
+        "Ecru"
+      ],
+      "stockBySize": {
+        "S": 6,
+        "M": 11,
+        "L": 9,
+        "XL": 4
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/sunfade-mineral-dye-tee-1.svg",
+        "images/products/sunfade-mineral-dye-tee-2.svg",
+        "images/products/sunfade-mineral-dye-tee-3.svg"
+      ],
+      "totalStock": 30,
+      "createdAt": "2026-11-01T21:00:00.000Z",
+      "updatedAt": "2026-11-01T21:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "name": "Ripstop Tactical Cargo Pant",
+      "slug": "ripstop-tactical-cargo-pant",
+      "description": "Wide-leg utility cargo trouser cut in 320 GSM cotton ripstop with articulated knees and bellows side pockets.",
+      "price": 8900,
+      "salePrice": null,
+      "category": "trousers",
+      "subcategory": "Cargo",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Olive",
+        "Washed Black"
+      ],
+      "stockBySize": {
+        "28": 6,
+        "30": 12,
+        "32": 14,
+        "34": 10,
+        "36": 5
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/ripstop-tactical-cargo-pant-1.svg",
+        "images/products/ripstop-tactical-cargo-pant-2.svg",
+        "images/products/ripstop-tactical-cargo-pant-3.svg"
+      ],
+      "totalStock": 47,
+      "createdAt": "2026-11-01T22:00:00.000Z",
+      "updatedAt": "2026-11-01T22:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "name": "Pleated Wide Twill Chino",
+      "slug": "pleated-wide-twill-chino",
+      "description": "Double-pleated relaxed chino tailored from brushed organic twill with horn-style button closure.",
+      "price": 7800,
+      "salePrice": null,
+      "category": "trousers",
+      "subcategory": "Chino",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Sand",
+        "Charcoal"
+      ],
+      "stockBySize": {
+        "28": 7,
+        "30": 11,
+        "32": 15,
+        "34": 9,
+        "36": 6
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/pleated-wide-twill-chino-1.svg",
+        "images/products/pleated-wide-twill-chino-2.svg",
+        "images/products/pleated-wide-twill-chino-3.svg"
+      ],
+      "totalStock": 48,
+      "createdAt": "2026-11-01T23:00:00.000Z",
+      "updatedAt": "2026-11-01T23:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "name": "Heavy Fleece Street Jogger",
+      "slug": "heavy-fleece-street-jogger",
+      "description": "440 GSM French terry jogger featuring concealed zip side pockets, pintuck front seam, and elasticated cuffs.",
+      "price": 6900,
+      "salePrice": 5600,
+      "category": "trousers",
+      "subcategory": "Jogger",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Charcoal",
+        "Ash"
+      ],
+      "stockBySize": {
+        "28": 9,
+        "30": 14,
+        "32": 16,
+        "34": 11,
+        "36": 7
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/heavy-fleece-street-jogger-1.svg",
+        "images/products/heavy-fleece-street-jogger-2.svg",
+        "images/products/heavy-fleece-street-jogger-3.svg"
+      ],
+      "totalStock": 57,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "name": "Selvedge Relaxed Straight Jean",
+      "slug": "selvedge-relaxed-straight-jean",
+      "description": "13.5 oz rinsed denim engineered with a mid-rise block and straight architectural leg fall.",
+      "price": 9400,
+      "salePrice": null,
+      "category": "trousers",
+      "subcategory": "Denim",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Indigo",
+        "Washed Black"
+      ],
+      "stockBySize": {
+        "28": 5,
+        "30": 10,
+        "32": 12,
+        "34": 8,
+        "36": 4
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/selvedge-relaxed-straight-jean-1.svg",
+        "images/products/selvedge-relaxed-straight-jean-2.svg",
+        "images/products/selvedge-relaxed-straight-jean-3.svg"
+      ],
+      "totalStock": 39,
+      "createdAt": "2026-11-02T01:00:00.000Z",
+      "updatedAt": "2026-11-02T01:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "name": "Parachute Drawcord Cargo",
+      "slug": "parachute-drawcord-cargo",
+      "description": "Lightweight water-repellent nylon-cotton cargo pant with adjustable ankle toggles and roomy thigh volume.",
+      "price": 8400,
+      "salePrice": 6900,
+      "category": "trousers",
+      "subcategory": "Cargo",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Stone",
+        "Jet Black"
+      ],
+      "stockBySize": {
+        "28": 8,
+        "30": 12,
+        "32": 13,
+        "34": 9,
+        "36": 0
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/parachute-drawcord-cargo-1.svg",
+        "images/products/parachute-drawcord-cargo-2.svg",
+        "images/products/parachute-drawcord-cargo-3.svg"
+      ],
+      "totalStock": 42,
+      "createdAt": "2026-11-02T02:00:00.000Z",
+      "updatedAt": "2026-11-02T02:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "name": "Cropped Architectural Chino",
+      "slug": "cropped-architectural-chino",
+      "description": "Ankle-grazing tapered chino constructed in crisp stretch cotton gabardine for clean footwear pairing.",
+      "price": 7500,
+      "salePrice": null,
+      "category": "trousers",
+      "subcategory": "Chino",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Navy",
+        "Bone"
+      ],
+      "stockBySize": {
+        "28": 7,
+        "30": 10,
+        "32": 14,
+        "34": 10,
+        "36": 5
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/cropped-architectural-chino-1.svg",
+        "images/products/cropped-architectural-chino-2.svg",
+        "images/products/cropped-architectural-chino-3.svg"
+      ],
+      "totalStock": 46,
+      "createdAt": "2026-11-02T03:00:00.000Z",
+      "updatedAt": "2026-11-02T03:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "name": "Vintage Wash Baggy Jean",
+      "slug": "vintage-wash-baggy-jean",
+      "description": "Oversized skate-fit 14 oz denim washed down for broken-in drape with reinforced back pockets.",
+      "price": 9200,
+      "salePrice": 7700,
+      "category": "trousers",
+      "subcategory": "Denim",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Slate",
+        "Charcoal"
+      ],
+      "stockBySize": {
+        "28": 6,
+        "30": 9,
+        "32": 11,
+        "34": 8,
+        "36": 5
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/vintage-wash-baggy-jean-1.svg",
+        "images/products/vintage-wash-baggy-jean-2.svg",
+        "images/products/vintage-wash-baggy-jean-3.svg"
+      ],
+      "totalStock": 39,
+      "createdAt": "2026-11-02T04:00:00.000Z",
+      "updatedAt": "2026-11-02T04:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "name": "Tech Nylon Track Pant",
+      "slug": "tech-nylon-track-pant",
+      "description": "Crinkle matte-nylon track trouser lined with breathable mesh and zippered hem vents.",
+      "price": 7200,
+      "salePrice": null,
+      "category": "trousers",
+      "subcategory": "Jogger",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Jet Black",
+        "Sage"
+      ],
+      "stockBySize": {
+        "28": 8,
+        "30": 13,
+        "32": 15,
+        "34": 11,
+        "36": 6
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/tech-nylon-track-pant-1.svg",
+        "images/products/tech-nylon-track-pant-2.svg",
+        "images/products/tech-nylon-track-pant-3.svg"
+      ],
+      "totalStock": 53,
+      "createdAt": "2026-11-02T05:00:00.000Z",
+      "updatedAt": "2026-11-02T05:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "name": "Double-Knee Carpenter Pant",
+      "slug": "double-knee-carpenter-pant",
+      "description": "Heavy canvas utility trouser with layered knee panels, hammer loop, and triple-stitched outseams.",
+      "price": 8800,
+      "salePrice": null,
+      "category": "trousers",
+      "subcategory": "Cargo",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Espresso",
+        "Ecru"
+      ],
+      "stockBySize": {
+        "28": 5,
+        "30": 11,
+        "32": 12,
+        "34": 9,
+        "36": 4
+      },
+      "isNewArrival": true,
+      "images": [
+        "images/products/double-knee-carpenter-pant-1.svg",
+        "images/products/double-knee-carpenter-pant-2.svg",
+        "images/products/double-knee-carpenter-pant-3.svg"
+      ],
+      "totalStock": 41,
+      "createdAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "name": "Minimalist Wool-Blend Trouser",
+      "slug": "minimalist-wool-blend-trouser",
+      "description": "Fluid wide-straight tailored trouser featuring concealed hook waist and crease-resistant finish.",
+      "price": 9800,
+      "salePrice": 8200,
+      "category": "trousers",
+      "subcategory": "Chino",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Charcoal",
+        "Espresso"
+      ],
+      "stockBySize": {
+        "28": 4,
+        "30": 8,
+        "32": 10,
+        "34": 7,
+        "36": 4
+      },
+      "isNewArrival": false,
+      "images": [
+        "images/products/minimalist-wool-blend-trouser-1.svg",
+        "images/products/minimalist-wool-blend-trouser-2.svg",
+        "images/products/minimalist-wool-blend-trouser-3.svg"
+      ],
+      "totalStock": 33,
+      "createdAt": "2026-11-02T07:00:00.000Z",
+      "updatedAt": "2026-11-02T07:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "KOVA Admin",
+      "email": "admin@kova-demo.local",
+      "passwordHash": "b6e300a60e2fd0cb5902e699582575b9ce6b77c69025c72475a7fcbb21a66f12",
+      "role": "admin",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Ayaan Tariq",
+      "email": "customer@kova-demo.local",
+      "passwordHash": "02622488f173a8c51801ffd128df045543d81b4c3276d8f0afc12ea031354d2a",
+      "role": "customer",
+      "createdAt": "2026-11-01T09:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "orderNumber": "KOVA-DEMO01",
+      "userId": 2,
+      "customerName": "Ayaan Tariq",
+      "customerEmail": "customer@kova-demo.local",
+      "customerPhone": "+92 300 1234567",
+      "shippingAddress": "House 14, Street 7, Gulberg III",
+      "city": "Lahore",
+      "postalCode": "54660",
+      "notes": "Call before arrival",
+      "paymentMethod": "COD",
+      "status": "shipped",
+      "subtotal": 13400,
+      "shippingFee": 0,
+      "total": 13400,
+      "createdAt": "2026-11-20T14:30:00.000Z",
+      "updatedAt": "2026-11-21T10:15:00.000Z",
+      "items": [
+        {
+          "id": 1,
+          "productId": 1,
+          "productName": "Heavyweight Boxy Tee 01",
+          "productSlug": "heavyweight-boxy-tee-01",
+          "size": "L",
+          "color": "Washed Black",
+          "unitPrice": 4500,
+          "quantity": 1,
+          "image": "images/products/heavyweight-boxy-tee-01-1.svg"
+        },
+        {
+          "id": 2,
+          "productId": 13,
+          "productName": "Ripstop Tactical Cargo Pant",
+          "productSlug": "ripstop-tactical-cargo-pant",
+          "size": "32",
+          "color": "Olive",
+          "unitPrice": 8900,
+          "quantity": 1,
+          "image": "images/products/ripstop-tactical-cargo-pant-1.svg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "orderNumber": "KOVA-DEMO02",
+      "userId": 2,
+      "customerName": "Ayaan Tariq",
+      "customerEmail": "customer@kova-demo.local",
+      "customerPhone": "+92 300 1234567",
+      "shippingAddress": "House 14, Street 7, Gulberg III",
+      "city": "Lahore",
+      "postalCode": "54660",
+      "notes": "",
+      "paymentMethod": "COD",
+      "status": "pending",
+      "subtotal": 3400,
+      "shippingFee": 250,
+      "total": 3650,
+      "createdAt": "2026-11-25T16:45:00.000Z",
+      "updatedAt": "2026-11-25T16:45:00.000Z",
+      "items": [
+        {
+          "id": 3,
+          "productId": 2,
+          "productName": "Archive Drop-Shoulder Tee",
+          "productSlug": "archive-drop-shoulder-tee",
+          "size": "M",
+          "color": "Charcoal",
+          "unitPrice": 3400,
+          "quantity": 1,
+          "image": "images/products/archive-drop-shoulder-tee-1.svg"
+        }
+      ]
+    }
+  ]
+}

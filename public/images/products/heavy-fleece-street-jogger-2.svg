@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#ECECE9"/>
+  <line x1="60" y1="60" x2="740" y2="60" stroke="#DCDCD8" stroke-width="1"/>
+  <line x1="60" y1="900" x2="740" y2="900" stroke="#DCDCD8" stroke-width="1"/>
+  <text x="60" y="46" font-family="monospace" font-size="12" letter-spacing="3" fill="#6B6B6B">KOVA STUDIO / JOGGER</text>
+  <text x="740" y="46" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="2" fill="#6B6B6B">02 / 03</text>
+  
+    <path d="M272 165 L528 165 L520 830 L442 830 L400 395 L358 830 L280 830 Z"
+      fill="#C7C8C5" stroke="#202022" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="271" y1="205" x2="529" y2="205" stroke="#202022" stroke-width="2" opacity="0.6"/>
+    
+      <rect x="295" y="255" width="76" height="62" fill="none" stroke="#202022" stroke-width="1.8" opacity="0.65"/>
+      <rect x="429" y="255" width="76" height="62" fill="none" stroke="#202022" stroke-width="1.8" opacity="0.65"/>
+    
+    
+    
+      <rect x="282" y="804" width="74" height="26" fill="#C7C8C5" stroke="#202022" stroke-width="2"/>
+      <rect x="444" y="804" width="74" height="26" fill="#C7C8C5" stroke="#202022" stroke-width="2"/>
+    
+    
+  
+  <text x="60" y="940" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#111111">HEAVY FLEECE STREET JOGGER</text>
+  <text x="740" y="940" text-anchor="end" font-family="monospace" font-size="12" fill="#6B6B6B">ASH</text>
+</svg>

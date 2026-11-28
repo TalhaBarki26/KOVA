@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <rect width="1400" height="900" fill="#EAE9E4"/>
+  <rect x="80" y="80" width="1240" height="740" fill="#F4F4F0" stroke="#18181A" stroke-width="1.5"/>
+  <g transform="translate(180, 40) scale(0.9)">
+    
+      <path d="M275 180 L345 162 Q400 194 455 162 L525 180 L650 285 L580 375 L525 328 L525 805 L275 805 L275 328 L220 375 L150 285 Z"
+        fill="#222224" stroke="#EAEAE6" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M345 162 Q400 218 455 162" fill="none" stroke="#EAEAE6" stroke-width="3"/>
+         <path d="M338 168 Q400 232 462 168" fill="none" stroke="#EAEAE6" stroke-width="1.5" opacity="0.55"/>
+      
+      <line x1="275" y1="783" x2="525" y2="783" stroke="#EAEAE6" stroke-width="1.4" opacity="0.4"/>
+      <rect x="372" y="218" width="56" height="18" fill="none" stroke="#EAEAE6" stroke-width="1.4" opacity="0.5"/>
+      <text x="400" y="231" text-anchor="middle" font-family="monospace" font-size="10" fill="#EAEAE6" opacity="0.75">KOVA</text>
+    
+  </g>
+  <g transform="translate(650, 50) scale(0.9)">
+    
+    <path d="M272 165 L528 165 L545 845 L430 845 L400 395 L370 845 L255 845 Z"
+      fill="#4C5440" stroke="#EAEAE6" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="271" y1="205" x2="529" y2="205" stroke="#EAEAE6" stroke-width="2" opacity="0.6"/>
+    
+      <line x1="400" y1="165" x2="400" y2="325" stroke="#EAEAE6" stroke-width="2" opacity="0.65"/>
+      <path d="M275 210 Q315 245 315 295" fill="none" stroke="#EAEAE6" stroke-width="1.8" opacity="0.55"/>
+      <path d="M525 210 Q485 245 485 295" fill="none" stroke="#EAEAE6" stroke-width="1.8" opacity="0.55"/>
+    
+    
+    
+      <line x1="255" y1="827" x2="370" y2="827" stroke="#EAEAE6" stroke-width="1.4" opacity="0.45"/>
+      <line x1="430" y1="827" x2="545" y2="827" stroke="#EAEAE6" stroke-width="1.4" opacity="0.45"/>
+    
+    
+      <rect x="248" y="452" width="56" height="92" rx="2" fill="#4C5440" stroke="#EAEAE6" stroke-width="2.2"/>
+      <line x1="248" y1="478" x2="304" y2="478" stroke="#EAEAE6" stroke-width="1.6"/>
+      <rect x="496" y="452" width="56" height="92" rx="2" fill="#4C5440" stroke="#EAEAE6" stroke-width="2.2"/>
+      <line x1="496" y1="478" x2="552" y2="478" stroke="#EAEAE6" stroke-width="1.6"/>
+    
+  
+  </g>
+  <text x="120" y="775" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="5" fill="#555555">AUTUMN / WINTER ARCHIVE — NON-COMMERCIAL DEMO</text>
+</svg>
